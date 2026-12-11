@@ -5,6 +5,8 @@ After a wildfire, the first heavy rains wash ash and sediment into the reservoir
 
 In Portugal this now happens after every major fire season (2024, 2025 and again in 2026), and APA and the water utilities respond with emergency measures case by case. The problem is that water quality in reservoirs is mostly sampled once a month. The FRISCO team concluded that monthly sampling may miss fast changes from large post-fire rain events, so proxies that can be monitored continuously or detect fire impacts at monthly frequency are needed.
 
+Our project tests whether open satellite turbidity data, combined with burned-area maps and rainfall, can fill that gap. The result would be a watchlist of the reservoirs to monitor first after each fire season.
+
 ### Step 1: Identifying the problem
 Lilly: How is the water quality affected by wild fire ? General problem and indicators used.
 
