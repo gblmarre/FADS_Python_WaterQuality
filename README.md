@@ -14,3 +14,7 @@ Gab: How is the information processed and by who ? How is the communication and 
 
 Anton: How is the Data prelevated and how is it managed ? Frequency and details of sampling. Models used already ? 
 
+### Step 2: Solution 
+### Step 3: Python and Visualisation
+### Step 4: Pitch
+
