@@ -18,3 +18,5 @@ Anton: How is the Data prelevated and how is it managed ? Frequency and details 
 ### Step 3: Python and Visualisation
 ### Step 4: Pitch
 
+### Tools
+Assignment Notes: https://docs.google.com/document/d/15Nq0XktkOI88OvlbwT12i78wwDxBxadwra6CGeAbWE4/edit?usp=sharing
